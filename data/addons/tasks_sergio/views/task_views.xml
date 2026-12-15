@@ -1,0 +1,47 @@
+<odoo>
+  <data>
+    <!-- ==================== TAREAS ==================== -->
+    <record model="ir.ui.view" id="task_view_list">
+      <field name="name">tasks_sergio.task.list</field>
+      <field name="model">tasks_sergio.task</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="code"/>
+          <field name="name"/>
+          <field name="priority"/>
+          <field name="sprint_id"/>
+          <field name="is_done"/>
+        </list>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="task_view_form">
+      <field name="name">tasks_sergio.task.form</field>
+      <field name="model">tasks_sergio.task</field>
+      <field name="arch" type="xml">
+        <form>
+          <sheet>
+            <group>
+              <field name="code"/>
+              <field name="name"/>
+              <field name="description"/>
+              <field name="priority"/>
+              <field name="start_date"/>
+              <field name="end_date"/>
+              <field name="is_done"/>
+              <field name="sprint_id"/>
+              <field name="technology_ids" widget="many2many_tags"/>
+            </group>
+          </sheet>
+        </form>
+      </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="task_action">
+      <field name="name">Tareas</field>
+      <field name="res_model">tasks_sergio.task</field>
+      <field name="view_mode">list,form</field>
+    </record>
+
+  </data>
+</odoo>

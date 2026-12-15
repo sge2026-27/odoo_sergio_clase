@@ -1,0 +1,13 @@
+<odoo>
+  <data>
+    <!-- ==================== MENÚS ==================== -->
+    <menuitem name="Tareas Sergio" id="menu_root" sequence="-1"/>
+    <menuitem name="Gestión" id="menu_management" parent="menu_root"/>
+    <menuitem name="Tareas" id="menu_tasks" parent="menu_management"
+              action="task_action" sequence="10"/>
+    <menuitem name="Sprints" id="menu_sprints" parent="menu_management"
+              action="sprint_action" sequence="20"/>
+    <menuitem name="Tecnologías" id="menu_technologies" parent="menu_management"
+              action="technology_action" sequence="30"/>
+  </data>
+</odoo>
