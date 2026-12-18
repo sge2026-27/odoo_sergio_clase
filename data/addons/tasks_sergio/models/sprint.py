@@ -1,10 +1,15 @@
 from datetime import timedelta
 from odoo import api, models, fields
+from odoo.exceptions import ValidationError
 
 class Sprint(models.Model):
     _name = 'tasks_sergio.sprint'
     _description = 'Sprint de un proyecto'
 
+    _name_unique = models.Constraint(
+        'UNIQUE(name)',
+        "Ya existe un sprint con ese nombre.")
+        
     name = fields.Char(
         string="Nombre",
         required=True,
@@ -27,6 +32,7 @@ class Sprint(models.Model):
 
     duration = fields.Integer(
         string="Duración (días)",
+        default=14,
         help="Número de días que dura el sprint")
 
     task_ids = fields.One2many(
@@ -43,4 +49,14 @@ class Sprint(models.Model):
                 sprint.end_date = sprint.start_date + timedelta(days=sprint.duration)
             else:
                 sprint.end_date = sprint.start_date            
+
+
+    # *********** VALIDACIONES ********************
+    @api.constrains('duration')
+    def _check_duration(self):
+        for sprint in self:
+            if sprint.duration < 1 or sprint.duration > 30:
+                raise ValidationError(
+                    "La duración del sprint debe estar entre 1 y 30 días.")
+
 
