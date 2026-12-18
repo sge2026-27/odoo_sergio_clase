@@ -33,7 +33,7 @@
     </record>
 
     <!-- Menús -->
-    <menuitem id="menu_hola_mundo_v2_root" name="Hola Mundo V2"/>
+    <menuitem id="menu_hola_mundo_v2_root" name="Hola Mundo V2" sequence="8"/>
     <menuitem id="menu_hola_mundo_v2" name="Mensajes" parent="menu_hola_mundo_v2_root"/>
     <menuitem id="menu_hola_mundo_v2_items" name="Ver Mensajes" parent="menu_hola_mundo_v2" action="action_hola_mundo_v2"/>
 </odoo>

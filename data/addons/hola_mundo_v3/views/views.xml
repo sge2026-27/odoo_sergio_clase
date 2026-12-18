@@ -37,7 +37,7 @@
 -->
 
     <!-- Top menu item -->
-    <menuitem name="hola_mundo_v3" id="hola_mundo_v3.menu_root" sequence="1"/>
+    <menuitem name="hola_mundo_v3" id="hola_mundo_v3.menu_root" sequence="9"/>
     <!-- menu categories -->
     <menuitem name="Menu 1" id="hola_mundo_v3.menu_1" parent="hola_mundo_v3.menu_root"/>
 <!--

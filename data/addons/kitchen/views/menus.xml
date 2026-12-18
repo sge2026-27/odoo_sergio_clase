@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <menuitem name="Cocina" id="menu_root" sequence="1"/>
+  <menuitem name="Carta" id="menu_carta" parent="menu_root"/>
+  <menuitem name="Platos" id="menu_dishes" parent="menu_carta" action="dish_action" sequence="10"/>
+  <menuitem name="Categorías" id="menu_categories" parent="menu_carta" action="category_action" sequence="20"/>
+  <menuitem name="Menús" id="menu_menus" parent="menu_carta" action="menu_action" sequence="30"/>
+  <menuitem name="Ingredientes" id="menu_ingredients" parent="menu_carta" action="ingredient_action" sequence="40"/>
+</odoo>

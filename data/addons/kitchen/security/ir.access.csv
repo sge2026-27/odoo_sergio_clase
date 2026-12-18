@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+access_dish_user,kitchen_tunombre.dish user,kitchen_tunombre.dish,base.group_user,crud,
+access_category_user,kitchen_tunombre.category user,kitchen_tunombre.category,base.group_user,crud,
+access_menu_user,kitchen_tunombre.menu user,kitchen_tunombre.menu,base.group_user,crud,
+access_ingredient_user,kitchen_tunombre.ingredient user,kitchen_tunombre.ingredient,base.group_user,crud,
